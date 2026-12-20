@@ -1,9 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Replace YOUR-PRODUCTION-DOMAIN with the verified production domain before submitting this sitemap. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://YOUR-PRODUCTION-DOMAIN/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
-<url><loc>https://YOUR-PRODUCTION-DOMAIN/privacy.html</loc><priority>0.3</priority></url>
-<url><loc>https://YOUR-PRODUCTION-DOMAIN/terms.html</loc><priority>0.3</priority></url>
-<url><loc>https://YOUR-PRODUCTION-DOMAIN/cookies.html</loc><priority>0.3</priority></url>
-<url><loc>https://YOUR-PRODUCTION-DOMAIN/refunds.html</loc><priority>0.3</priority></url>
+  <url><loc>https://zanryx.vercel.app/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://zanryx.vercel.app/iptv-solutions.html</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://zanryx.vercel.app/app-development.html</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://zanryx.vercel.app/website-development.html</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://zanryx.vercel.app/rom-development.html</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://zanryx.vercel.app/ui-ux-design.html</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://zanryx.vercel.app/privacy.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://zanryx.vercel.app/terms.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://zanryx.vercel.app/cookies.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://zanryx.vercel.app/refunds.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>
