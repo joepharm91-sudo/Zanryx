@@ -1,23 +1,28 @@
-# ZANRYX Digital Solutions
+# ZANRYX — Digital Technology & Software Solutions
 
-Responsive static company website. The root `index.html` is self-contained and can be deployed directly to Vercel or any static host.
+Official website: https://zanryx.vercel.app  
+Official Telegram: https://t.me/Zanryx
 
-## Included
-- Premium responsive homepage with services, about, mission, vision, values, portfolio demonstrations, process, FAQ and enquiry form.
-- Language selector for English, French, Spanish, Arabic (RTL), German, Portuguese, Simplified Chinese, Russian, Turkish, Italian, Japanese and Korean. The primary navigation and hero/service/portfolio/about headings are translated; the rest of long-form content and legal pages remain English in this first version.
-- Telegram and email floating links, portfolio filters and a quick-answer demo chat.
-- Privacy, terms, cookies, refunds, robots.txt and sitemap.xml.
+A responsive static company website deployed on Vercel from this repository.
 
-## Important before launch
-1. Confirm domain, legal business details and governing law; update canonical, Open Graph and sitemap URLs.
-2. Replace demonstration portfolio concepts with approved real work and client permissions.
-3. Validate reported experience and project statistics before publishing as substantiated claims.
-4. Do not publish invented reviews. Collect genuine client feedback and permission.
-5. The enquiry form opens Telegram or the visitor's email application; it does not submit to a backend or store leads. Add a secure server-side endpoint, spam protection and email delivery before relying on it for lead capture.
-6. Quick chat is an automated demo, not live staffed chat. Connect a chat provider if human live chat is required.
-7. Newsletter signup opens an email draft; connect a compliant mailing provider for actual subscription management.
-8. Complete professional translation, locale-specific URLs and SEO metadata for all languages. Have legal notices reviewed for the jurisdictions served.
-9. Add the verified domain to Google Search Console and submit sitemap after deployment; configure HTTPS at the host.
-10. IPTV and streaming work must use authorized applications and licensed content distribution.
+## Main service areas
+- IPTV application branding and authorised software solutions
+- Android and iOS application development
+- Website and web application development
+- Custom Android ROM and device software projects
+- UI/UX and product interface design
+- Software and cloud solutions
 
-Contact: Zanryxtech@gmail.com · https://t.me/Zanryx
+## Website and search visibility
+- Dedicated service landing pages with unique titles, descriptions and canonical URLs
+- Organization, Service and FAQ structured data
+- XML sitemap at https://zanryx.vercel.app/sitemap.xml
+- robots.txt permits public crawling and explicitly allows OAI-SearchBot
+- All customer project enquiries are directed through the official Telegram account @Zanryx
+
+## Important operating notes
+- Portfolio demonstration concepts must remain clearly labelled as demonstrations unless replaced by approved real client work.
+- Publish only authentic testimonials, project outcomes, experience claims and credentials.
+- The website enquiry form prepares a Telegram message; the visitor must review and send it in Telegram.
+- IPTV and streaming projects must use authorised applications and properly licensed content.
+- Search crawler access does not guarantee indexing, ranking or ChatGPT recommendations.
